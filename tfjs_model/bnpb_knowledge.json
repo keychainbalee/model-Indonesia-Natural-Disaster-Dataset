@@ -1,0 +1,5598 @@
+{
+  "aceh barat": {
+    "riwayat_bencana": [
+      "Banjir (26 kali)",
+      "Cuaca Ekstrem (18 kali)",
+      "Gelombang Pasang / Abrasi (6 kali)",
+      "Kebakaran Hutan Dan Lahan (47 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 147,
+    "rumah_terendam": 22981
+  },
+  "aceh barat daya": {
+    "riwayat_bencana": [
+      "Banjir (18 kali)",
+      "Cuaca Ekstrem (11 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (16 kali)",
+      "Puting Beliung (3 kali)"
+    ],
+    "rumah_rusak": 142,
+    "rumah_terendam": 5670
+  },
+  "aceh besar": {
+    "riwayat_bencana": [
+      "Banjir (18 kali)",
+      "Cuaca Ekstrem (35 kali)",
+      "Kebakaran Hutan Dan Lahan (103 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 369,
+    "rumah_terendam": 3446
+  },
+  "aceh jaya": {
+    "riwayat_bencana": [
+      "Banjir (39 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (35 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 23,
+    "rumah_terendam": 18287
+  },
+  "aceh selatan": {
+    "riwayat_bencana": [
+      "Banjir (58 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (49 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 167,
+    "rumah_terendam": 21604
+  },
+  "aceh singkil": {
+    "riwayat_bencana": [
+      "Banjir (29 kali)",
+      "Cuaca Ekstrem (11 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (16 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 47,
+    "rumah_terendam": 22015
+  },
+  "aceh tamiang": {
+    "riwayat_bencana": [
+      "Banjir (31 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 16,
+    "rumah_terendam": 37892
+  },
+  "aceh tengah": {
+    "riwayat_bencana": [
+      "Banjir (24 kali)",
+      "Cuaca Ekstrem (26 kali)",
+      "Kebakaran Hutan Dan Lahan (53 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (13 kali)"
+    ],
+    "rumah_rusak": 422,
+    "rumah_terendam": 4069
+  },
+  "aceh tenggara": {
+    "riwayat_bencana": [
+      "Banjir (54 kali)",
+      "Cuaca Ekstrem (14 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (8 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 1842,
+    "rumah_terendam": 13097
+  },
+  "aceh timur": {
+    "riwayat_bencana": [
+      "Banjir (47 kali)",
+      "Cuaca Ekstrem (25 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 422,
+    "rumah_terendam": 32381
+  },
+  "aceh utara": {
+    "riwayat_bencana": [
+      "Banjir (40 kali)",
+      "Cuaca Ekstrem (20 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (13 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 143,
+    "rumah_terendam": 77113
+  },
+  "agam": {
+    "riwayat_bencana": [
+      "Banjir (31 kali)",
+      "Cuaca Ekstrem (36 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (12 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (24 kali)"
+    ],
+    "rumah_rusak": 1006,
+    "rumah_terendam": 2917
+  },
+  "alor": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 2734,
+    "rumah_terendam": 1978
+  },
+  "asahan": {
+    "riwayat_bencana": [
+      "Banjir (36 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (7 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 99,
+    "rumah_terendam": 22962
+  },
+  "badung": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (22 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (4 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (50 kali)"
+    ],
+    "rumah_rusak": 117,
+    "rumah_terendam": 800
+  },
+  "balangan": {
+    "riwayat_bencana": [
+      "Banjir (66 kali)",
+      "Cuaca Ekstrem (13 kali)",
+      "Kebakaran Hutan Dan Lahan (75 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (7 kali)"
+    ],
+    "rumah_rusak": 27,
+    "rumah_terendam": 23808
+  },
+  "bandung": {
+    "riwayat_bencana": [
+      "Banjir (122 kali)",
+      "Cuaca Ekstrem (74 kali)",
+      "Gempa Bumi (6 kali)",
+      "Kebakaran Hutan Dan Lahan (22 kali)",
+      "Kekeringan (9 kali)",
+      "Puting Beliung (18 kali)",
+      "Tanah Longsor (95 kali)"
+    ],
+    "rumah_rusak": 7600,
+    "rumah_terendam": 286147
+  },
+  "bandung barat": {
+    "riwayat_bencana": [
+      "Banjir (21 kali)",
+      "Cuaca Ekstrem (49 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (7 kali)",
+      "Tanah Longsor (148 kali)"
+    ],
+    "rumah_rusak": 1329,
+    "rumah_terendam": 1182
+  },
+  "banggai": {
+    "riwayat_bencana": [
+      "Banjir (36 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gelombang Pasang / Abrasi (4 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 425,
+    "rumah_terendam": 8827
+  },
+  "banggai kepulauan": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (1 kali)"
+    ],
+    "rumah_rusak": 31,
+    "rumah_terendam": 826
+  },
+  "banggai laut": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gelombang Pasang / Abrasi (4 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 145,
+    "rumah_terendam": 873
+  },
+  "bangka": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (22 kali)",
+      "Kebakaran Hutan Dan Lahan (10 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (8 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 543,
+    "rumah_terendam": 4630
+  },
+  "bangka barat": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (14 kali)",
+      "Kebakaran Hutan Dan Lahan (11 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 159,
+    "rumah_terendam": 5523
+  },
+  "bangka selatan": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Puting Beliung (2 kali)"
+    ],
+    "rumah_rusak": 359,
+    "rumah_terendam": 236
+  },
+  "bangka tengah": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (53 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 220,
+    "rumah_terendam": 851
+  },
+  "bangkalan": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 152,
+    "rumah_terendam": 18467
+  },
+  "bangli": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (18 kali)"
+    ],
+    "rumah_rusak": 275,
+    "rumah_terendam": 18
+  },
+  "banjar": {
+    "riwayat_bencana": [
+      "Banjir (33 kali)",
+      "Cuaca Ekstrem (62 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (130 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (8 kali)",
+      "Tanah Longsor (11 kali)"
+    ],
+    "rumah_rusak": 20681,
+    "rumah_terendam": 157042
+  },
+  "banjarnegara": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (90 kali)"
+    ],
+    "rumah_rusak": 2676,
+    "rumah_terendam": 1462
+  },
+  "bantaeng": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 2379,
+    "rumah_terendam": 1224
+  },
+  "bantul": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (48 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (28 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (7 kali)",
+      "Tanah Longsor (10 kali)"
+    ],
+    "rumah_rusak": 983,
+    "rumah_terendam": 1602
+  },
+  "banyuasin": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (11 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (19 kali)",
+      "Puting Beliung (2 kali)"
+    ],
+    "rumah_rusak": 260,
+    "rumah_terendam": 1324
+  },
+  "banyumas": {
+    "riwayat_bencana": [
+      "Banjir (46 kali)",
+      "Cuaca Ekstrem (66 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (11 kali)",
+      "Kekeringan (8 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (146 kali)"
+    ],
+    "rumah_rusak": 1059,
+    "rumah_terendam": 9395
+  },
+  "banyuwangi": {
+    "riwayat_bencana": [
+      "Banjir (39 kali)",
+      "Cuaca Ekstrem (17 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (9 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (9 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 1136,
+    "rumah_terendam": 8058
+  },
+  "barito kuala": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (29 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (55 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 461,
+    "rumah_terendam": 6903
+  },
+  "barito selatan": {
+    "riwayat_bencana": [
+      "Banjir (27 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (26 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 69,
+    "rumah_terendam": 48459
+  },
+  "barito timur": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)"
+    ],
+    "rumah_rusak": 2,
+    "rumah_terendam": 357
+  },
+  "barito utara": {
+    "riwayat_bencana": [
+      "Banjir (22 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (16 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 5,
+    "rumah_terendam": 32810
+  },
+  "barru": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (25 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 687,
+    "rumah_terendam": 6304
+  },
+  "batang": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (14 kali)"
+    ],
+    "rumah_rusak": 92,
+    "rumah_terendam": 2127
+  },
+  "batanghari": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Kebakaran Hutan Dan Lahan (49 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 128,
+    "rumah_terendam": 26518
+  },
+  "batu bara": {
+    "riwayat_bencana": [
+      "Banjir (34 kali)",
+      "Cuaca Ekstrem (12 kali)",
+      "Puting Beliung (6 kali)"
+    ],
+    "rumah_rusak": 99,
+    "rumah_terendam": 33139
+  },
+  "bekasi": {
+    "riwayat_bencana": [
+      "Banjir (59 kali)",
+      "Cuaca Ekstrem (18 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kekeringan (10 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (7 kali)"
+    ],
+    "rumah_rusak": 745,
+    "rumah_terendam": 75176
+  },
+  "belitung": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (29 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 181,
+    "rumah_terendam": 2547
+  },
+  "belitung timur": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (80 kali)",
+      "Puting Beliung (3 kali)"
+    ],
+    "rumah_rusak": 50,
+    "rumah_terendam": 100
+  },
+  "belu": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (18 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 435,
+    "rumah_terendam": 758
+  },
+  "bener meriah": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (38 kali)",
+      "Kebakaran Hutan Dan Lahan (39 kali)",
+      "Puting Beliung (8 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 311,
+    "rumah_terendam": 30
+  },
+  "bengkalis": {
+    "riwayat_bencana": [
+      "Banjir (29 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (44 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 10,
+    "rumah_terendam": 8950
+  },
+  "bengkayang": {
+    "riwayat_bencana": [
+      "Banjir (33 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (13 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 224,
+    "rumah_terendam": 7722
+  },
+  "bengkulu selatan": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 145,
+    "rumah_terendam": 2842
+  },
+  "bengkulu tengah": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Puting Beliung (2 kali)"
+    ],
+    "rumah_rusak": 506,
+    "rumah_terendam": 3349
+  },
+  "bengkulu utara": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 47,
+    "rumah_terendam": 4467
+  },
+  "berau": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (58 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 10,
+    "rumah_terendam": 7560
+  },
+  "bima": {
+    "riwayat_bencana": [
+      "Banjir (60 kali)",
+      "Cuaca Ekstrem (14 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 7285,
+    "rumah_terendam": 22346
+  },
+  "bintan": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (16 kali)",
+      "Kebakaran Hutan Dan Lahan (147 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 43,
+    "rumah_terendam": 4188
+  },
+  "bireuen": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Cuaca Ekstrem (25 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 114,
+    "rumah_terendam": 9642
+  },
+  "blitar": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (26 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (4 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (14 kali)",
+      "Tanah Longsor (16 kali)"
+    ],
+    "rumah_rusak": 2503,
+    "rumah_terendam": 2706
+  },
+  "blora": {
+    "riwayat_bencana": [
+      "Banjir (41 kali)",
+      "Cuaca Ekstrem (32 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Kekeringan (6 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (11 kali)"
+    ],
+    "rumah_rusak": 763,
+    "rumah_terendam": 11309
+  },
+  "boalemo": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 21,
+    "rumah_terendam": 8492
+  },
+  "bogor": {
+    "riwayat_bencana": [
+      "Banjir (208 kali)",
+      "Cuaca Ekstrem (790 kali)",
+      "Gempa Bumi (15 kali)",
+      "Kebakaran Hutan Dan Lahan (7 kali)",
+      "Kekeringan (30 kali)",
+      "Puting Beliung (142 kali)",
+      "Tanah Longsor (747 kali)"
+    ],
+    "rumah_rusak": 14838,
+    "rumah_terendam": 52144
+  },
+  "bojonegoro": {
+    "riwayat_bencana": [
+      "Banjir (49 kali)",
+      "Cuaca Ekstrem (31 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 3605,
+    "rumah_terendam": 13824
+  },
+  "bolaang mongondow": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 428,
+    "rumah_terendam": 5932
+  },
+  "bolaang mongondow selatan": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (2 kali)"
+    ],
+    "rumah_rusak": 128,
+    "rumah_terendam": 20529
+  },
+  "bolaang mongondow timur": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)"
+    ],
+    "rumah_rusak": 8,
+    "rumah_terendam": 1857
+  },
+  "bolaang mongondow utara": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)"
+    ],
+    "rumah_rusak": 7211,
+    "rumah_terendam": 2506
+  },
+  "bombana": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (2 kali)"
+    ],
+    "rumah_rusak": 9,
+    "rumah_terendam": 70
+  },
+  "bondowoso": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (22 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (7 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (9 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 1861,
+    "rumah_terendam": 1223
+  },
+  "bone": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (33 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 298,
+    "rumah_terendam": 3679
+  },
+  "bone bolango": {
+    "riwayat_bencana": [
+      "Banjir (24 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kekeringan (3 kali)"
+    ],
+    "rumah_rusak": 417,
+    "rumah_terendam": 10298
+  },
+  "boven digoel": {
+    "riwayat_bencana": [
+      "Gempa Bumi (1 kali)"
+    ],
+    "rumah_rusak": 8,
+    "rumah_terendam": 0
+  },
+  "boyolali": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (35 kali)",
+      "Erupsi Gunung Api (8 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (17 kali)"
+    ],
+    "rumah_rusak": 840,
+    "rumah_terendam": 2296
+  },
+  "brebes": {
+    "riwayat_bencana": [
+      "Banjir (55 kali)",
+      "Cuaca Ekstrem (35 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (88 kali)"
+    ],
+    "rumah_rusak": 1098,
+    "rumah_terendam": 39779
+  },
+  "buleleng": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (8 kali)",
+      "Kebakaran Hutan Dan Lahan (9 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (33 kali)"
+    ],
+    "rumah_rusak": 285,
+    "rumah_terendam": 319
+  },
+  "bulukumba": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (26 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 211,
+    "rumah_terendam": 1417
+  },
+  "bulungan": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (40 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 20,
+    "rumah_terendam": 3007
+  },
+  "bungo": {
+    "riwayat_bencana": [
+      "Banjir (18 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (15 kali)"
+    ],
+    "rumah_rusak": 10,
+    "rumah_terendam": 24643
+  },
+  "buol": {
+    "riwayat_bencana": [
+      "Banjir (27 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gelombang Pasang / Abrasi (5 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 129,
+    "rumah_terendam": 5791
+  },
+  "buru": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 146,
+    "rumah_terendam": 1547
+  },
+  "buru selatan": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 1,
+    "rumah_terendam": 127
+  },
+  "buton": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)"
+    ],
+    "rumah_rusak": 43,
+    "rumah_terendam": 299
+  },
+  "buton selatan": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 98,
+    "rumah_terendam": 727
+  },
+  "buton tengah": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)"
+    ],
+    "rumah_rusak": 74,
+    "rumah_terendam": 754
+  },
+  "buton utara": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 13,
+    "rumah_terendam": 2225
+  },
+  "ciamis": {
+    "riwayat_bencana": [
+      "Banjir (32 kali)",
+      "Cuaca Ekstrem (148 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Kekeringan (7 kali)",
+      "Puting Beliung (16 kali)",
+      "Tanah Longsor (130 kali)"
+    ],
+    "rumah_rusak": 3323,
+    "rumah_terendam": 6475
+  },
+  "cianjur": {
+    "riwayat_bencana": [
+      "Banjir (27 kali)",
+      "Cuaca Ekstrem (16 kali)",
+      "Gempa Bumi (6 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (54 kali)"
+    ],
+    "rumah_rusak": 57303,
+    "rumah_terendam": 2529
+  },
+  "cilacap": {
+    "riwayat_bencana": [
+      "Banjir (86 kali)",
+      "Cuaca Ekstrem (178 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (22 kali)",
+      "Kekeringan (13 kali)",
+      "Puting Beliung (42 kali)",
+      "Tanah Longsor (121 kali)"
+    ],
+    "rumah_rusak": 3401,
+    "rumah_terendam": 61434
+  },
+  "cirebon": {
+    "riwayat_bencana": [
+      "Banjir (84 kali)",
+      "Cuaca Ekstrem (54 kali)",
+      "Kebakaran Hutan Dan Lahan (34 kali)",
+      "Kekeringan (10 kali)",
+      "Puting Beliung (11 kali)",
+      "Tanah Longsor (10 kali)"
+    ],
+    "rumah_rusak": 1711,
+    "rumah_terendam": 143296
+  },
+  "dairi": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Kebakaran Hutan Dan Lahan (14 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 448,
+    "rumah_terendam": 769
+  },
+  "deiyai": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)"
+    ],
+    "rumah_rusak": 35,
+    "rumah_terendam": 31
+  },
+  "deli serdang": {
+    "riwayat_bencana": [
+      "Banjir (37 kali)",
+      "Cuaca Ekstrem (40 kali)",
+      "Tanah Longsor (12 kali)"
+    ],
+    "rumah_rusak": 1639,
+    "rumah_terendam": 17773
+  },
+  "demak": {
+    "riwayat_bencana": [
+      "Banjir (33 kali)",
+      "Cuaca Ekstrem (27 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (2 kali)"
+    ],
+    "rumah_rusak": 1821,
+    "rumah_terendam": 184856
+  },
+  "dharmasraya": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 586,
+    "rumah_terendam": 4625
+  },
+  "dompu": {
+    "riwayat_bencana": [
+      "Banjir (37 kali)",
+      "Cuaca Ekstrem (16 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (7 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 642,
+    "rumah_terendam": 14281
+  },
+  "donggala": {
+    "riwayat_bencana": [
+      "Banjir (29 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Gempa Bumi Dan Tsunami (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 21575,
+    "rumah_terendam": 5736
+  },
+  "empat lawang": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 266,
+    "rumah_terendam": 2015
+  },
+  "ende": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (12 kali)",
+      "Gelombang Pasang / Abrasi (9 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 788,
+    "rumah_terendam": 972
+  },
+  "enrekang": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Kebakaran Hutan Dan Lahan (14 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (13 kali)"
+    ],
+    "rumah_rusak": 233,
+    "rumah_terendam": 3934
+  },
+  "fak fak": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 2,
+    "rumah_terendam": 727
+  },
+  "fak-fak": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)"
+    ],
+    "rumah_rusak": 25,
+    "rumah_terendam": 986
+  },
+  "flores timur": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Erupsi Gunung Api (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 1773,
+    "rumah_terendam": 1575
+  },
+  "garut": {
+    "riwayat_bencana": [
+      "Banjir (54 kali)",
+      "Cuaca Ekstrem (35 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (6 kali)",
+      "Kebakaran Hutan Dan Lahan (7 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (70 kali)"
+    ],
+    "rumah_rusak": 4479,
+    "rumah_terendam": 13839
+  },
+  "gayo lues": {
+    "riwayat_bencana": [
+      "Banjir (24 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (14 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (10 kali)"
+    ],
+    "rumah_rusak": 484,
+    "rumah_terendam": 7554
+  },
+  "gianyar": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (18 kali)",
+      "Gempa Bumi (2 kali)",
+      "Tanah Longsor (14 kali)"
+    ],
+    "rumah_rusak": 48,
+    "rumah_terendam": 1
+  },
+  "gorontalo": {
+    "riwayat_bencana": [
+      "Banjir (32 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (13 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 69,
+    "rumah_terendam": 16620
+  },
+  "gorontalo utara": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 342,
+    "rumah_terendam": 10607
+  },
+  "gowa": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 239,
+    "rumah_terendam": 1749
+  },
+  "gresik": {
+    "riwayat_bencana": [
+      "Banjir (67 kali)",
+      "Cuaca Ekstrem (12 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (3 kali)"
+    ],
+    "rumah_rusak": 7214,
+    "rumah_terendam": 55067
+  },
+  "grobogan": {
+    "riwayat_bencana": [
+      "Banjir (66 kali)",
+      "Cuaca Ekstrem (36 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Kekeringan (6 kali)",
+      "Puting Beliung (9 kali)",
+      "Tanah Longsor (14 kali)"
+    ],
+    "rumah_rusak": 2157,
+    "rumah_terendam": 62722
+  },
+  "gunung mas": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 13039
+  },
+  "gunungkidul": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (29 kali)",
+      "Gelombang Pasang / Abrasi (4 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (38 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (12 kali)"
+    ],
+    "rumah_rusak": 1001,
+    "rumah_terendam": 583
+  },
+  "halmahera barat": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (3 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 131,
+    "rumah_terendam": 2288
+  },
+  "halmahera selatan": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gempa Bumi (3 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 3968,
+    "rumah_terendam": 253
+  },
+  "halmahera tengah": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)"
+    ],
+    "rumah_rusak": 50,
+    "rumah_terendam": 1139
+  },
+  "halmahera timur": {
+    "riwayat_bencana": [
+      "Banjir (22 kali)",
+      "Cuaca Ekstrem (2 kali)"
+    ],
+    "rumah_rusak": 30,
+    "rumah_terendam": 2427
+  },
+  "halmahera utara": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (4 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 650,
+    "rumah_terendam": 4735
+  },
+  "hulu sungai selatan": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (19 kali)",
+      "Kebakaran Hutan Dan Lahan (89 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 72,
+    "rumah_terendam": 6445
+  },
+  "hulu sungai tengah": {
+    "riwayat_bencana": [
+      "Banjir (26 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kebakaran Hutan Dan Lahan (32 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 1448,
+    "rumah_terendam": 41519
+  },
+  "hulu sungai utara": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (10 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 90,
+    "rumah_terendam": 60303
+  },
+  "humbang hasundutan": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 88,
+    "rumah_terendam": 855
+  },
+  "indragiri hilir": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Cuaca Ekstrem (19 kali)",
+      "Gelombang Pasang / Abrasi (9 kali)",
+      "Kebakaran Hutan Dan Lahan (38 kali)",
+      "Tanah Longsor (24 kali)"
+    ],
+    "rumah_rusak": 459,
+    "rumah_terendam": 10875
+  },
+  "indragiri hulu": {
+    "riwayat_bencana": [
+      "Banjir (29 kali)",
+      "Kebakaran Hutan Dan Lahan (38 kali)"
+    ],
+    "rumah_rusak": 416,
+    "rumah_terendam": 25625
+  },
+  "indramayu": {
+    "riwayat_bencana": [
+      "Banjir (22 kali)",
+      "Cuaca Ekstrem (16 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 729,
+    "rumah_terendam": 88203
+  },
+  "intan jaya": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 727
+  },
+  "jayapura": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 1156,
+    "rumah_terendam": 4622
+  },
+  "jayawijaya": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 1263
+  },
+  "jember": {
+    "riwayat_bencana": [
+      "Banjir (64 kali)",
+      "Cuaca Ekstrem (64 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (6 kali)",
+      "Kebakaran Hutan Dan Lahan (11 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (17 kali)",
+      "Tanah Longsor (23 kali)"
+    ],
+    "rumah_rusak": 1163,
+    "rumah_terendam": 21169
+  },
+  "jembrana": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (12 kali)",
+      "Gelombang Pasang / Abrasi (7 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (3 kali)",
+      "Tanah Longsor (12 kali)"
+    ],
+    "rumah_rusak": 290,
+    "rumah_terendam": 7308
+  },
+  "jeneponto": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (6 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 1313,
+    "rumah_terendam": 2424
+  },
+  "jepara": {
+    "riwayat_bencana": [
+      "Banjir (43 kali)",
+      "Cuaca Ekstrem (108 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (8 kali)",
+      "Tanah Longsor (45 kali)"
+    ],
+    "rumah_rusak": 849,
+    "rumah_terendam": 8331
+  },
+  "jombang": {
+    "riwayat_bencana": [
+      "Banjir (32 kali)",
+      "Cuaca Ekstrem (29 kali)",
+      "Kebakaran Hutan Dan Lahan (14 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (6 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 634,
+    "rumah_terendam": 28757
+  },
+  "kab pegunungan bintang": {
+    "riwayat_bencana": [
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 0
+  },
+  "kampar": {
+    "riwayat_bencana": [
+      "Banjir (45 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (50 kali)",
+      "Puting Beliung (6 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 2110,
+    "rumah_terendam": 12568
+  },
+  "kapuas": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (11 kali)",
+      "Kebakaran Hutan Dan Lahan (24 kali)",
+      "Puting Beliung (2 kali)"
+    ],
+    "rumah_rusak": 70,
+    "rumah_terendam": 30733
+  },
+  "kapuas hulu": {
+    "riwayat_bencana": [
+      "Banjir (44 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (7 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 24,
+    "rumah_terendam": 64627
+  },
+  "karanganyar": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (21 kali)",
+      "Kebakaran Hutan Dan Lahan (13 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (35 kali)"
+    ],
+    "rumah_rusak": 435,
+    "rumah_terendam": 117
+  },
+  "karangasem": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (25 kali)",
+      "Erupsi Gunung Api (27 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (6 kali)",
+      "Kebakaran Hutan Dan Lahan (15 kali)",
+      "Kekeringan (6 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (45 kali)"
+    ],
+    "rumah_rusak": 1742,
+    "rumah_terendam": 2484
+  },
+  "karawang": {
+    "riwayat_bencana": [
+      "Banjir (71 kali)",
+      "Cuaca Ekstrem (67 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (27 kali)",
+      "Tanah Longsor (7 kali)"
+    ],
+    "rumah_rusak": 3159,
+    "rumah_terendam": 148305
+  },
+  "karimun": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (13 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 177,
+    "rumah_terendam": 1437
+  },
+  "karo": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Erupsi Gunung Api (19 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 97,
+    "rumah_terendam": 727
+  },
+  "katingan": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Kebakaran Hutan Dan Lahan (22 kali)"
+    ],
+    "rumah_rusak": 5,
+    "rumah_terendam": 36924
+  },
+  "kaur": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Gempa Bumi (2 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 689,
+    "rumah_terendam": 4221
+  },
+  "kayong utara": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 2,
+    "rumah_terendam": 4645
+  },
+  "kebumen": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (27 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (32 kali)"
+    ],
+    "rumah_rusak": 363,
+    "rumah_terendam": 3650
+  },
+  "kediri": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (8 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 341,
+    "rumah_terendam": 1116
+  },
+  "keerom": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 1970
+  },
+  "kendal": {
+    "riwayat_bencana": [
+      "Banjir (44 kali)",
+      "Cuaca Ekstrem (58 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (11 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (10 kali)",
+      "Tanah Longsor (55 kali)"
+    ],
+    "rumah_rusak": 925,
+    "rumah_terendam": 45932
+  },
+  "kep. siau tagulandang biaro": {
+    "riwayat_bencana": [
+      "Erupsi Gunung Api (2 kali)"
+    ],
+    "rumah_rusak": 363,
+    "rumah_terendam": 0
+  },
+  "kepahiang": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (11 kali)"
+    ],
+    "rumah_rusak": 336,
+    "rumah_terendam": 1566
+  },
+  "kepulauan anambas": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 28,
+    "rumah_terendam": 1235
+  },
+  "kepulauan aru": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 18,
+    "rumah_terendam": 243
+  },
+  "kepulauan mentawai": {
+    "riwayat_bencana": [
+      "Banjir (26 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (5 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 103,
+    "rumah_terendam": 2900
+  },
+  "kepulauan meranti": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Kebakaran Hutan Dan Lahan (21 kali)"
+    ],
+    "rumah_rusak": 407,
+    "rumah_terendam": 1368
+  },
+  "kepulauan sangihe": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)"
+    ],
+    "rumah_rusak": 99,
+    "rumah_terendam": 1878
+  },
+  "kepulauan selayar": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (30 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 74,
+    "rumah_terendam": 8
+  },
+  "kepulauan seribu": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (2 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 146,
+    "rumah_terendam": 0
+  },
+  "kepulauan siau tagulandang biaro": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)"
+    ],
+    "rumah_rusak": 30,
+    "rumah_terendam": 787
+  },
+  "kepulauan sula": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 201,
+    "rumah_terendam": 2932
+  },
+  "kepulauan talaud": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (3 kali)"
+    ],
+    "rumah_rusak": 186,
+    "rumah_terendam": 279
+  },
+  "kepulauan tanimbar": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 712,
+    "rumah_terendam": 290
+  },
+  "kepulauan yapen": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)"
+    ],
+    "rumah_rusak": 90,
+    "rumah_terendam": 206
+  },
+  "kerinci": {
+    "riwayat_bencana": [
+      "Banjir (25 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Tanah Longsor (9 kali)"
+    ],
+    "rumah_rusak": 466,
+    "rumah_terendam": 9025
+  },
+  "ketapang": {
+    "riwayat_bencana": [
+      "Banjir (33 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (48 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 16,
+    "rumah_terendam": 78760
+  },
+  "klaten": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (48 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (31 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (11 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 709,
+    "rumah_terendam": 2314
+  },
+  "klungkung": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Gempa Bumi (1 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 44,
+    "rumah_terendam": 100
+  },
+  "kolaka": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kekeringan (1 kali)"
+    ],
+    "rumah_rusak": 28,
+    "rumah_terendam": 2574
+  },
+  "kolaka timur": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Kekeringan (1 kali)"
+    ],
+    "rumah_rusak": 109,
+    "rumah_terendam": 309
+  },
+  "kolaka utara": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 90,
+    "rumah_terendam": 336
+  },
+  "konawe": {
+    "riwayat_bencana": [
+      "Banjir (21 kali)",
+      "Cuaca Ekstrem (10 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (3 kali)"
+    ],
+    "rumah_rusak": 6405,
+    "rumah_terendam": 5898
+  },
+  "konawe selatan": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (2 kali)"
+    ],
+    "rumah_rusak": 13,
+    "rumah_terendam": 1220
+  },
+  "konawe utara": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)"
+    ],
+    "rumah_rusak": 435,
+    "rumah_terendam": 3547
+  },
+  "kota adm. jakarta barat": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 4,
+    "rumah_terendam": 2057
+  },
+  "kota adm. jakarta selatan": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 38,
+    "rumah_terendam": 4323
+  },
+  "kota adm. jakarta timur": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 2,
+    "rumah_terendam": 3638
+  },
+  "kota adm. jakarta utara": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 2183
+  },
+  "kota ambon": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (5 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Tanah Longsor (25 kali)"
+    ],
+    "rumah_rusak": 2020,
+    "rumah_terendam": 2726
+  },
+  "kota balikpapan": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (14 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (20 kali)"
+    ],
+    "rumah_rusak": 55,
+    "rumah_terendam": 5486
+  },
+  "kota banda aceh": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 7,
+    "rumah_terendam": 0
+  },
+  "kota bandar lampung": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (7 kali)",
+      "Tsunami (1 kali)"
+    ],
+    "rumah_rusak": 989,
+    "rumah_terendam": 4441
+  },
+  "kota bandung": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Gempa Bumi (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (10 kali)"
+    ],
+    "rumah_rusak": 100,
+    "rumah_terendam": 3550
+  },
+  "kota banjar": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (19 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 1190,
+    "rumah_terendam": 63
+  },
+  "kota banjarbaru": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (157 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 4,
+    "rumah_terendam": 5567
+  },
+  "kota banjarmasin": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (10 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 83,
+    "rumah_terendam": 59423
+  },
+  "kota batam": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (9 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 218,
+    "rumah_terendam": 0
+  },
+  "kota batu": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (18 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (21 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (23 kali)"
+    ],
+    "rumah_rusak": 670,
+    "rumah_terendam": 1591
+  },
+  "kota baubau": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 10,
+    "rumah_terendam": 1086
+  },
+  "kota bekasi": {
+    "riwayat_bencana": [
+      "Banjir (30 kali)",
+      "Cuaca Ekstrem (10 kali)",
+      "Puting Beliung (2 kali)"
+    ],
+    "rumah_rusak": 9515,
+    "rumah_terendam": 144890
+  },
+  "kota bengkulu": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 522,
+    "rumah_terendam": 17473
+  },
+  "kota bima": {
+    "riwayat_bencana": [
+      "Banjir (30 kali)",
+      "Cuaca Ekstrem (9 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (10 kali)"
+    ],
+    "rumah_rusak": 102,
+    "rumah_terendam": 14445
+  },
+  "kota binjai": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Puting Beliung (4 kali)"
+    ],
+    "rumah_rusak": 185,
+    "rumah_terendam": 9559
+  },
+  "kota bitung": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 254,
+    "rumah_terendam": 5553
+  },
+  "kota blitar": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (2 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 60,
+    "rumah_terendam": 0
+  },
+  "kota bogor": {
+    "riwayat_bencana": [
+      "Banjir (37 kali)",
+      "Cuaca Ekstrem (111 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (9 kali)",
+      "Tanah Longsor (230 kali)"
+    ],
+    "rumah_rusak": 2444,
+    "rumah_terendam": 1912
+  },
+  "kota bontang": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (32 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 13,
+    "rumah_terendam": 8699
+  },
+  "kota bukittinggi": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 2,
+    "rumah_terendam": 1319
+  },
+  "kota cilegon": {
+    "riwayat_bencana": [
+      "Banjir (18 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 56,
+    "rumah_terendam": 9510
+  },
+  "kota cimahi": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (18 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 235,
+    "rumah_terendam": 1923
+  },
+  "kota cirebon": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (9 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 65,
+    "rumah_terendam": 10857
+  },
+  "kota denpasar": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 43,
+    "rumah_terendam": 72
+  },
+  "kota depok": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (10 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (8 kali)"
+    ],
+    "rumah_rusak": 147,
+    "rumah_terendam": 2325
+  },
+  "kota dumai": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (43 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 4,
+    "rumah_terendam": 3600
+  },
+  "kota gorontalo": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 1471,
+    "rumah_terendam": 6456
+  },
+  "kota gunung sitoli": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 89,
+    "rumah_terendam": 825
+  },
+  "kota gunungsitoli": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 24,
+    "rumah_terendam": 3374
+  },
+  "kota jakarta barat": {
+    "riwayat_bencana": [
+      "Banjir (20 kali)",
+      "Cuaca Ekstrem (3 kali)"
+    ],
+    "rumah_rusak": 33,
+    "rumah_terendam": 790
+  },
+  "kota jakarta pusat": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 4,
+    "rumah_terendam": 0
+  },
+  "kota jakarta selatan": {
+    "riwayat_bencana": [
+      "Banjir (41 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (8 kali)"
+    ],
+    "rumah_rusak": 14,
+    "rumah_terendam": 6972
+  },
+  "kota jakarta timur": {
+    "riwayat_bencana": [
+      "Banjir (47 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (10 kali)"
+    ],
+    "rumah_rusak": 15,
+    "rumah_terendam": 8878
+  },
+  "kota jakarta utara": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 302,
+    "rumah_terendam": 1605
+  },
+  "kota jambi": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 1,
+    "rumah_terendam": 5955
+  },
+  "kota jayapura": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Gempa Bumi (2 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 1716,
+    "rumah_terendam": 2149
+  },
+  "kota kediri": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 8,
+    "rumah_terendam": 64
+  },
+  "kota kendari": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (12 kali)"
+    ],
+    "rumah_rusak": 160,
+    "rumah_terendam": 6130
+  },
+  "kota kotamobagu": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 3,
+    "rumah_terendam": 829
+  },
+  "kota kupang": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (21 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 13595,
+    "rumah_terendam": 22945
+  },
+  "kota langsa": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (11 kali)",
+      "Kebakaran Hutan Dan Lahan (14 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 223,
+    "rumah_terendam": 23589
+  },
+  "kota lhokseumawe": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kebakaran Hutan Dan Lahan (21 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 23,
+    "rumah_terendam": 5035
+  },
+  "kota lubuk linggau": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 300,
+    "rumah_terendam": 1098
+  },
+  "kota madiun": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (4 kali)"
+    ],
+    "rumah_rusak": 3,
+    "rumah_terendam": 63
+  },
+  "kota magelang": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 5
+  },
+  "kota makassar": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kekeringan (1 kali)"
+    ],
+    "rumah_rusak": 283,
+    "rumah_terendam": 6887
+  },
+  "kota malang": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (16 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (26 kali)"
+    ],
+    "rumah_rusak": 373,
+    "rumah_terendam": 1674
+  },
+  "kota manado": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 2433,
+    "rumah_terendam": 9269
+  },
+  "kota mataram": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Gelombang Pasang / Abrasi (5 kali)",
+      "Gempa Bumi (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 13497,
+    "rumah_terendam": 842
+  },
+  "kota medan": {
+    "riwayat_bencana": [
+      "Banjir (52 kali)",
+      "Cuaca Ekstrem (40 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (10 kali)"
+    ],
+    "rumah_rusak": 818,
+    "rumah_terendam": 178151
+  },
+  "kota metro": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 50,
+    "rumah_terendam": 0
+  },
+  "kota mojokerto": {
+    "riwayat_bencana": [
+      "Kekeringan (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 0
+  },
+  "kota padang": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (14 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 251,
+    "rumah_terendam": 14646
+  },
+  "kota padang panjang": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 32,
+    "rumah_terendam": 126
+  },
+  "kota padang sidempuan": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 20,
+    "rumah_terendam": 1245
+  },
+  "kota pagar alam": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 10,
+    "rumah_terendam": 51
+  },
+  "kota palangkaraya": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (40 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 25,
+    "rumah_terendam": 38013
+  },
+  "kota palembang": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)"
+    ],
+    "rumah_rusak": 57,
+    "rumah_terendam": 827
+  },
+  "kota palopo": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 149,
+    "rumah_terendam": 6914
+  },
+  "kota palu": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Gempa Bumi Dan Tsunami (1 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 55134,
+    "rumah_terendam": 1978
+  },
+  "kota pangkal pinang": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Kekeringan (1 kali)"
+    ],
+    "rumah_rusak": 1,
+    "rumah_terendam": 1205
+  },
+  "kota pangkalpinang": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (9 kali)",
+      "Kebakaran Hutan Dan Lahan (22 kali)",
+      "Puting Beliung (4 kali)"
+    ],
+    "rumah_rusak": 126,
+    "rumah_terendam": 2680
+  },
+  "kota pare-pare": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 905,
+    "rumah_terendam": 556
+  },
+  "kota parepare": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (9 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 511,
+    "rumah_terendam": 659
+  },
+  "kota pariaman": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 27,
+    "rumah_terendam": 678
+  },
+  "kota pasuruan": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (2 kali)"
+    ],
+    "rumah_rusak": 1,
+    "rumah_terendam": 5851
+  },
+  "kota payakumbuh": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (4 kali)"
+    ],
+    "rumah_rusak": 13,
+    "rumah_terendam": 66
+  },
+  "kota pekalongan": {
+    "riwayat_bencana": [
+      "Banjir (29 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 16,
+    "rumah_terendam": 28463
+  },
+  "kota pekanbaru": {
+    "riwayat_bencana": [
+      "Banjir (23 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (22 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 1669,
+    "rumah_terendam": 5733
+  },
+  "kota pematang siantar": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 6,
+    "rumah_terendam": 510
+  },
+  "kota pematangsiantar": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 884
+  },
+  "kota pontianak": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (12 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 943,
+    "rumah_terendam": 0
+  },
+  "kota prabumulih": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Puting Beliung (2 kali)"
+    ],
+    "rumah_rusak": 378,
+    "rumah_terendam": 6840
+  },
+  "kota probolinggo": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 1,
+    "rumah_terendam": 1106
+  },
+  "kota sabang": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (38 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (7 kali)",
+      "Puting Beliung (10 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 103,
+    "rumah_terendam": 1266
+  },
+  "kota salatiga": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 12,
+    "rumah_terendam": 0
+  },
+  "kota samarinda": {
+    "riwayat_bencana": [
+      "Banjir (28 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (28 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (70 kali)"
+    ],
+    "rumah_rusak": 147,
+    "rumah_terendam": 24271
+  },
+  "kota sawahlunto": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Tanah Longsor (9 kali)"
+    ],
+    "rumah_rusak": 46,
+    "rumah_terendam": 242
+  },
+  "kota semarang": {
+    "riwayat_bencana": [
+      "Banjir (60 kali)",
+      "Cuaca Ekstrem (123 kali)",
+      "Gelombang Pasang / Abrasi (4 kali)",
+      "Kebakaran Hutan Dan Lahan (10 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (11 kali)",
+      "Tanah Longsor (147 kali)"
+    ],
+    "rumah_rusak": 929,
+    "rumah_terendam": 117514
+  },
+  "kota serang": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 394,
+    "rumah_terendam": 7676
+  },
+  "kota sibolga": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Tanah Longsor (10 kali)"
+    ],
+    "rumah_rusak": 46,
+    "rumah_terendam": 150
+  },
+  "kota singkawang": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)"
+    ],
+    "rumah_rusak": 68,
+    "rumah_terendam": 4761
+  },
+  "kota solok": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 5,
+    "rumah_terendam": 4243
+  },
+  "kota sorong": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 469,
+    "rumah_terendam": 6302
+  },
+  "kota subulussalam": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 133,
+    "rumah_terendam": 10024
+  },
+  "kota sukabumi": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (9 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (7 kali)"
+    ],
+    "rumah_rusak": 1142,
+    "rumah_terendam": 743
+  },
+  "kota sungai penuh": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 151,
+    "rumah_terendam": 15098
+  },
+  "kota surabaya": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)"
+    ],
+    "rumah_rusak": 10,
+    "rumah_terendam": 727
+  },
+  "kota surakarta": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 37,
+    "rumah_terendam": 9107
+  },
+  "kota tangerang": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 5049,
+    "rumah_terendam": 6460
+  },
+  "kota tangerang selatan": {
+    "riwayat_bencana": [
+      "Banjir (26 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 8,
+    "rumah_terendam": 15919
+  },
+  "kota tanjung balai": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 6,
+    "rumah_terendam": 23230
+  },
+  "kota tanjung pinang": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (43 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 19,
+    "rumah_terendam": 1540
+  },
+  "kota tarakan": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (9 kali)",
+      "Tanah Longsor (64 kali)"
+    ],
+    "rumah_rusak": 141,
+    "rumah_terendam": 1590
+  },
+  "kota tasikmalaya": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (77 kali)",
+      "Gempa Bumi (4 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (20 kali)",
+      "Tanah Longsor (32 kali)"
+    ],
+    "rumah_rusak": 372,
+    "rumah_terendam": 57
+  },
+  "kota tebing tinggi": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)"
+    ],
+    "rumah_rusak": 1,
+    "rumah_terendam": 20062
+  },
+  "kota tegal": {
+    "riwayat_bencana": [
+      "Banjir (21 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Gelombang Pasang / Abrasi (4 kali)",
+      "Kebakaran Hutan Dan Lahan (8 kali)",
+      "Kekeringan (1 kali)"
+    ],
+    "rumah_rusak": 112,
+    "rumah_terendam": 13883
+  },
+  "kota ternate": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 191,
+    "rumah_terendam": 1579
+  },
+  "kota tidore kepulauan": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 20,
+    "rumah_terendam": 1723
+  },
+  "kota tomohon": {
+    "riwayat_bencana": [
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 0
+  },
+  "kota tual": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)"
+    ],
+    "rumah_rusak": 50,
+    "rumah_terendam": 311
+  },
+  "kota yogyakarta": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (20 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (14 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (7 kali)"
+    ],
+    "rumah_rusak": 161,
+    "rumah_terendam": 91
+  },
+  "kotabaru": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (21 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 1152,
+    "rumah_terendam": 1868
+  },
+  "kotawaringin barat": {
+    "riwayat_bencana": [
+      "Banjir (30 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (60 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 52,
+    "rumah_terendam": 31444
+  },
+  "kotawaringin timur": {
+    "riwayat_bencana": [
+      "Banjir (23 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (23 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 17586
+  },
+  "kuantan singingi": {
+    "riwayat_bencana": [
+      "Banjir (24 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (14 kali)"
+    ],
+    "rumah_rusak": 313,
+    "rumah_terendam": 54043
+  },
+  "kubu raya": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (24 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 665,
+    "rumah_terendam": 3708
+  },
+  "kudus": {
+    "riwayat_bencana": [
+      "Banjir (33 kali)",
+      "Cuaca Ekstrem (20 kali)",
+      "Kebakaran Hutan Dan Lahan (28 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (22 kali)"
+    ],
+    "rumah_rusak": 532,
+    "rumah_terendam": 76570
+  },
+  "kulon progo": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (27 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (17 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 104,
+    "rumah_terendam": 1
+  },
+  "kulonprogo": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Tanah Longsor (13 kali)"
+    ],
+    "rumah_rusak": 111,
+    "rumah_terendam": 1605
+  },
+  "kuningan": {
+    "riwayat_bencana": [
+      "Banjir (23 kali)",
+      "Cuaca Ekstrem (28 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (26 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (103 kali)"
+    ],
+    "rumah_rusak": 1611,
+    "rumah_terendam": 2297
+  },
+  "kupang": {
+    "riwayat_bencana": [
+      "Banjir (22 kali)",
+      "Cuaca Ekstrem (23 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (10 kali)"
+    ],
+    "rumah_rusak": 12367,
+    "rumah_terendam": 4955
+  },
+  "kutai barat": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Kebakaran Hutan Dan Lahan (37 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 1,
+    "rumah_terendam": 6504
+  },
+  "kutai kartanegara": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (28 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 22,
+    "rumah_terendam": 1449
+  },
+  "kutai kertanegara": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 68,
+    "rumah_terendam": 11881
+  },
+  "kutai timur": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Kebakaran Hutan Dan Lahan (35 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 547,
+    "rumah_terendam": 58784
+  },
+  "labuhan batu": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)"
+    ],
+    "rumah_rusak": 63,
+    "rumah_terendam": 7036
+  },
+  "labuhan batu selatan": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 12,
+    "rumah_terendam": 100
+  },
+  "labuhan batu utara": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)"
+    ],
+    "rumah_rusak": 145,
+    "rumah_terendam": 8767
+  },
+  "labuhanbatu": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 2628
+  },
+  "labuhanbatu selatan": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 5976
+  },
+  "labuhanbatu utara": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 249
+  },
+  "lahat": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 1193,
+    "rumah_terendam": 5165
+  },
+  "lamandau": {
+    "riwayat_bencana": [
+      "Banjir (26 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)"
+    ],
+    "rumah_rusak": 1,
+    "rumah_terendam": 19341
+  },
+  "lamongan": {
+    "riwayat_bencana": [
+      "Banjir (31 kali)",
+      "Cuaca Ekstrem (16 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 265,
+    "rumah_terendam": 57974
+  },
+  "lampung barat": {
+    "riwayat_bencana": [
+      "Banjir (20 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kebakaran Hutan Dan Lahan (9 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (10 kali)"
+    ],
+    "rumah_rusak": 127,
+    "rumah_terendam": 2703
+  },
+  "lampung selatan": {
+    "riwayat_bencana": [
+      "Banjir (18 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Erupsi Gunung Api (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (6 kali)",
+      "Tsunami (2 kali)"
+    ],
+    "rumah_rusak": 2125,
+    "rumah_terendam": 6911
+  },
+  "lampung tengah": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (9 kali)"
+    ],
+    "rumah_rusak": 936,
+    "rumah_terendam": 783
+  },
+  "lampung timur": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (33 kali)",
+      "Puting Beliung (17 kali)"
+    ],
+    "rumah_rusak": 1222,
+    "rumah_terendam": 1887
+  },
+  "lampung utara": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (3 kali)"
+    ],
+    "rumah_rusak": 36,
+    "rumah_terendam": 0
+  },
+  "landak": {
+    "riwayat_bencana": [
+      "Banjir (26 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)"
+    ],
+    "rumah_rusak": 93,
+    "rumah_terendam": 25046
+  },
+  "langkat": {
+    "riwayat_bencana": [
+      "Banjir (35 kali)",
+      "Cuaca Ekstrem (20 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 1015,
+    "rumah_terendam": 30192
+  },
+  "lanny jaya": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 10
+  },
+  "lebak": {
+    "riwayat_bencana": [
+      "Banjir (33 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Gempa Bumi (5 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (16 kali)"
+    ],
+    "rumah_rusak": 4873,
+    "rumah_terendam": 14829
+  },
+  "lebong": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 353,
+    "rumah_terendam": 5153
+  },
+  "lembata": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Gelombang Pasang / Abrasi (4 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 680,
+    "rumah_terendam": 1183
+  },
+  "lima puluh kota": {
+    "riwayat_bencana": [
+      "Banjir (40 kali)",
+      "Cuaca Ekstrem (23 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (18 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (16 kali)"
+    ],
+    "rumah_rusak": 673,
+    "rumah_terendam": 7248
+  },
+  "lingga": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (12 kali)"
+    ],
+    "rumah_rusak": 31,
+    "rumah_terendam": 749
+  },
+  "lombok barat": {
+    "riwayat_bencana": [
+      "Banjir (27 kali)",
+      "Cuaca Ekstrem (19 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kekeringan (4 kali)",
+      "Tanah Longsor (14 kali)"
+    ],
+    "rumah_rusak": 74501,
+    "rumah_terendam": 16927
+  },
+  "lombok tengah": {
+    "riwayat_bencana": [
+      "Banjir (22 kali)",
+      "Cuaca Ekstrem (17 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 25315,
+    "rumah_terendam": 4111
+  },
+  "lombok timur": {
+    "riwayat_bencana": [
+      "Banjir (26 kali)",
+      "Cuaca Ekstrem (13 kali)",
+      "Gempa Bumi (4 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 30363,
+    "rumah_terendam": 4452
+  },
+  "lombok utara": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (4 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 51033,
+    "rumah_terendam": 1243
+  },
+  "lumajang": {
+    "riwayat_bencana": [
+      "Banjir (20 kali)",
+      "Cuaca Ekstrem (9 kali)",
+      "Erupsi Gunung Api (2 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (4 kali)",
+      "Kebakaran Hutan Dan Lahan (8 kali)",
+      "Kekeringan (1 kali)",
+      "Letusan Gunung Api (1 kali)",
+      "Tanah Longsor (7 kali)"
+    ],
+    "rumah_rusak": 4718,
+    "rumah_terendam": 10572
+  },
+  "luwu": {
+    "riwayat_bencana": [
+      "Banjir (49 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 805,
+    "rumah_terendam": 23769
+  },
+  "luwu timur": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 142,
+    "rumah_terendam": 3640
+  },
+  "luwu utara": {
+    "riwayat_bencana": [
+      "Banjir (68 kali)",
+      "Cuaca Ekstrem (23 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 4367,
+    "rumah_terendam": 36111
+  },
+  "madiun": {
+    "riwayat_bencana": [
+      "Banjir (23 kali)",
+      "Cuaca Ekstrem (22 kali)",
+      "Kebakaran Hutan Dan Lahan (8 kali)",
+      "Puting Beliung (9 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 2025,
+    "rumah_terendam": 7865
+  },
+  "magelang": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (94 kali)",
+      "Erupsi Gunung Api (3 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (43 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (8 kali)",
+      "Tanah Longsor (124 kali)"
+    ],
+    "rumah_rusak": 2911,
+    "rumah_terendam": 1534
+  },
+  "magetan": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (13 kali)",
+      "Kebakaran Hutan Dan Lahan (11 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (8 kali)",
+      "Tanah Longsor (7 kali)"
+    ],
+    "rumah_rusak": 266,
+    "rumah_terendam": 1332
+  },
+  "mahakam ulu": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 7,
+    "rumah_terendam": 14
+  },
+  "majalengka": {
+    "riwayat_bencana": [
+      "Banjir (33 kali)",
+      "Cuaca Ekstrem (32 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (52 kali)",
+      "Kekeringan (5 kali)",
+      "Puting Beliung (15 kali)",
+      "Tanah Longsor (137 kali)"
+    ],
+    "rumah_rusak": 941,
+    "rumah_terendam": 20269
+  },
+  "majene": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (2 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 4447,
+    "rumah_terendam": 4260
+  },
+  "malaka": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kekeringan (2 kali)"
+    ],
+    "rumah_rusak": 3777,
+    "rumah_terendam": 12252
+  },
+  "malang": {
+    "riwayat_bencana": [
+      "Banjir (18 kali)",
+      "Cuaca Ekstrem (45 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (12 kali)",
+      "Tanah Longsor (18 kali)"
+    ],
+    "rumah_rusak": 13229,
+    "rumah_terendam": 5822
+  },
+  "malinau": {
+    "riwayat_bencana": [
+      "Banjir (21 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)"
+    ],
+    "rumah_rusak": 53,
+    "rumah_terendam": 25403
+  },
+  "maluku barat daya": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gempa Bumi (6 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 491,
+    "rumah_terendam": 852
+  },
+  "maluku tengah": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (6 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 9216,
+    "rumah_terendam": 3782
+  },
+  "maluku tenggara": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (10 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 108,
+    "rumah_terendam": 207
+  },
+  "maluku tenggara barat": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)"
+    ],
+    "rumah_rusak": 157,
+    "rumah_terendam": 727
+  },
+  "mamasa": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gempa Bumi (4 kali)",
+      "Tanah Longsor (18 kali)"
+    ],
+    "rumah_rusak": 968,
+    "rumah_terendam": 2370
+  },
+  "mamberamo raya": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (1 kali)"
+    ],
+    "rumah_rusak": 96,
+    "rumah_terendam": 35
+  },
+  "mamberamo tengah": {
+    "riwayat_bencana": [
+      "Gempa Bumi (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 41,
+    "rumah_terendam": 0
+  },
+  "mamuju": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gempa Bumi (2 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 11958,
+    "rumah_terendam": 8222
+  },
+  "mamuju tengah": {
+    "riwayat_bencana": [
+      "Banjir (21 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (4 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 94,
+    "rumah_terendam": 4570
+  },
+  "mandailing natal": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 357,
+    "rumah_terendam": 6607
+  },
+  "manggarai": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (24 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (13 kali)"
+    ],
+    "rumah_rusak": 699,
+    "rumah_terendam": 40
+  },
+  "manggarai barat": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (20 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (11 kali)"
+    ],
+    "rumah_rusak": 286,
+    "rumah_terendam": 819
+  },
+  "manggarai timur": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 100,
+    "rumah_terendam": 35
+  },
+  "manokwari": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang Dan Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 43,
+    "rumah_terendam": 4412
+  },
+  "manokwari selatan": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 1017
+  },
+  "mappi": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 436
+  },
+  "maros": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (20 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 308,
+    "rumah_terendam": 19305
+  },
+  "maybrat": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)"
+    ],
+    "rumah_rusak": 2,
+    "rumah_terendam": 36
+  },
+  "melawi": {
+    "riwayat_bencana": [
+      "Banjir (24 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kebakaran Hutan Dan Lahan (24 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (8 kali)"
+    ],
+    "rumah_rusak": 154,
+    "rumah_terendam": 140532
+  },
+  "mempawah": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (10 kali)",
+      "Kebakaran Hutan Dan Lahan (11 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 162,
+    "rumah_terendam": 21210
+  },
+  "merangin": {
+    "riwayat_bencana": [
+      "Banjir (21 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (26 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 38,
+    "rumah_terendam": 8038
+  },
+  "merauke": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gelombang Pasang Dan Abrasi (1 kali)"
+    ],
+    "rumah_rusak": 849,
+    "rumah_terendam": 1070
+  },
+  "mesuji": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)"
+    ],
+    "rumah_rusak": 12,
+    "rumah_terendam": 2608
+  },
+  "mimika": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 8,
+    "rumah_terendam": 0
+  },
+  "minahasa": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (9 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 197,
+    "rumah_terendam": 1207
+  },
+  "minahasa selatan": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 103,
+    "rumah_terendam": 1117
+  },
+  "minahasa tenggara": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Erupsi Gunung Api (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 80,
+    "rumah_terendam": 2815
+  },
+  "minahasa utara": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 375,
+    "rumah_terendam": 1761
+  },
+  "mojokerto": {
+    "riwayat_bencana": [
+      "Banjir (44 kali)",
+      "Cuaca Ekstrem (33 kali)",
+      "Kebakaran Hutan Dan Lahan (37 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 602,
+    "rumah_terendam": 7165
+  },
+  "morowali": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)"
+    ],
+    "rumah_rusak": 55,
+    "rumah_terendam": 1339
+  },
+  "morowali utara": {
+    "riwayat_bencana": [
+      "Banjir (25 kali)",
+      "Cuaca Ekstrem (10 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 320,
+    "rumah_terendam": 7267
+  },
+  "muara enim": {
+    "riwayat_bencana": [
+      "Banjir (25 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 76,
+    "rumah_terendam": 8072
+  },
+  "muaro jambi": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Kebakaran Hutan Dan Lahan (15 kali)"
+    ],
+    "rumah_rusak": 308,
+    "rumah_terendam": 4070
+  },
+  "muko muko": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Kekeringan (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 8
+  },
+  "mukomuko": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 28,
+    "rumah_terendam": 1869
+  },
+  "muna": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Kekeringan (1 kali)"
+    ],
+    "rumah_rusak": 15,
+    "rumah_terendam": 619
+  },
+  "muna barat": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 3,
+    "rumah_terendam": 1242
+  },
+  "murung raya": {
+    "riwayat_bencana": [
+      "Banjir (24 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (8 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 82,
+    "rumah_terendam": 19710
+  },
+  "musi banyu asin": {
+    "riwayat_bencana": [
+      "Banjir (21 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (8 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 62,
+    "rumah_terendam": 4563
+  },
+  "musi banyuasin": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 31,
+    "rumah_terendam": 8577
+  },
+  "musi rawas": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Puting Beliung (3 kali)"
+    ],
+    "rumah_rusak": 294,
+    "rumah_terendam": 15715
+  },
+  "musi rawas utara": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Puting Beliung (4 kali)"
+    ],
+    "rumah_rusak": 1399,
+    "rumah_terendam": 36080
+  },
+  "nabire": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 25,
+    "rumah_terendam": 1455
+  },
+  "nagan raya": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (25 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 73,
+    "rumah_terendam": 14053
+  },
+  "nagekeo": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 151,
+    "rumah_terendam": 1047
+  },
+  "natuna": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (11 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 170,
+    "rumah_terendam": 1245
+  },
+  "ngada": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (11 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 2036,
+    "rumah_terendam": 0
+  },
+  "nganjuk": {
+    "riwayat_bencana": [
+      "Banjir (23 kali)",
+      "Cuaca Ekstrem (23 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (34 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (7 kali)"
+    ],
+    "rumah_rusak": 378,
+    "rumah_terendam": 3045
+  },
+  "ngawi": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (13 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 84,
+    "rumah_terendam": 3903
+  },
+  "nias": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 15,
+    "rumah_terendam": 1715
+  },
+  "nias barat": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)"
+    ],
+    "rumah_rusak": 7,
+    "rumah_terendam": 1384
+  },
+  "nias selatan": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Gempa Bumi (2 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 15,
+    "rumah_terendam": 936
+  },
+  "nias utara": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)"
+    ],
+    "rumah_rusak": 4,
+    "rumah_terendam": 7202
+  },
+  "nunukan": {
+    "riwayat_bencana": [
+      "Banjir (26 kali)",
+      "Cuaca Ekstrem (10 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (62 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 65,
+    "rumah_terendam": 11410
+  },
+  "ogan ilir": {
+    "riwayat_bencana": [
+      "Banjir (20 kali)",
+      "Cuaca Ekstrem (20 kali)",
+      "Kebakaran Hutan Dan Lahan (48 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 311,
+    "rumah_terendam": 4679
+  },
+  "ogan komering ilir": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (12 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 82,
+    "rumah_terendam": 731
+  },
+  "ogan komering ulu": {
+    "riwayat_bencana": [
+      "Banjir (30 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (9 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 735,
+    "rumah_terendam": 25598
+  },
+  "ogan komering ulu selatan": {
+    "riwayat_bencana": [
+      "Banjir (22 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (14 kali)"
+    ],
+    "rumah_rusak": 113,
+    "rumah_terendam": 6573
+  },
+  "ogan komering ulu timur": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Cuaca Ekstrem (2 kali)"
+    ],
+    "rumah_rusak": 232,
+    "rumah_terendam": 447
+  },
+  "pacitan": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (16 kali)"
+    ],
+    "rumah_rusak": 301,
+    "rumah_terendam": 118
+  },
+  "padang lawas": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Puting Beliung (2 kali)"
+    ],
+    "rumah_rusak": 673,
+    "rumah_terendam": 1534
+  },
+  "padang lawas utara": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 67,
+    "rumah_terendam": 360
+  },
+  "padang pariaman": {
+    "riwayat_bencana": [
+      "Banjir (36 kali)",
+      "Cuaca Ekstrem (144 kali)",
+      "Gelombang Pasang / Abrasi (5 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Puting Beliung (20 kali)",
+      "Tanah Longsor (18 kali)"
+    ],
+    "rumah_rusak": 599,
+    "rumah_terendam": 17157
+  },
+  "pakpak bharat": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 137,
+    "rumah_terendam": 727
+  },
+  "pamekasan": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (26 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 900,
+    "rumah_terendam": 11732
+  },
+  "pandeglang": {
+    "riwayat_bencana": [
+      "Banjir (18 kali)",
+      "Cuaca Ekstrem (17 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (3 kali)",
+      "Tsunami (1 kali)"
+    ],
+    "rumah_rusak": 4913,
+    "rumah_terendam": 10943
+  },
+  "pangandaran": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (54 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (8 kali)"
+    ],
+    "rumah_rusak": 294,
+    "rumah_terendam": 5804
+  },
+  "pangkajene dan kepulauan": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (16 kali)"
+    ],
+    "rumah_rusak": 202,
+    "rumah_terendam": 0
+  },
+  "pangkajene kepulauan": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (28 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 313,
+    "rumah_terendam": 798
+  },
+  "paniai": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)"
+    ],
+    "rumah_rusak": 15,
+    "rumah_terendam": 30
+  },
+  "parigi moutong": {
+    "riwayat_bencana": [
+      "Banjir (53 kali)",
+      "Cuaca Ekstrem (9 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Gempa Bumi Dan Tsunami (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 5976,
+    "rumah_terendam": 8762
+  },
+  "pasaman": {
+    "riwayat_bencana": [
+      "Banjir (27 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 2562,
+    "rumah_terendam": 6651
+  },
+  "pasaman barat": {
+    "riwayat_bencana": [
+      "Banjir (32 kali)",
+      "Cuaca Ekstrem (19 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 3183,
+    "rumah_terendam": 5938
+  },
+  "pasangkayu": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Gelombang Pasang / Abrasi (6 kali)",
+      "Gempa Bumi Dan Tsunami (1 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 70,
+    "rumah_terendam": 2900
+  },
+  "paser": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (44 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 28,
+    "rumah_terendam": 10145
+  },
+  "pasuruan": {
+    "riwayat_bencana": [
+      "Banjir (56 kali)",
+      "Cuaca Ekstrem (17 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (12 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 487,
+    "rumah_terendam": 100048
+  },
+  "pati": {
+    "riwayat_bencana": [
+      "Banjir (66 kali)",
+      "Cuaca Ekstrem (34 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (9 kali)"
+    ],
+    "rumah_rusak": 1403,
+    "rumah_terendam": 49999
+  },
+  "pegunungan arfak": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)"
+    ],
+    "rumah_rusak": 33,
+    "rumah_terendam": 0
+  },
+  "pegunungan bintang": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 1455
+  },
+  "pekalongan": {
+    "riwayat_bencana": [
+      "Banjir (24 kali)",
+      "Cuaca Ekstrem (11 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (13 kali)"
+    ],
+    "rumah_rusak": 345,
+    "rumah_terendam": 38740
+  },
+  "pelalawan": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Kebakaran Hutan Dan Lahan (19 kali)"
+    ],
+    "rumah_rusak": 20,
+    "rumah_terendam": 14046
+  },
+  "pemalang": {
+    "riwayat_bencana": [
+      "Banjir (27 kali)",
+      "Cuaca Ekstrem (27 kali)",
+      "Kebakaran Hutan Dan Lahan (7 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (6 kali)",
+      "Tanah Longsor (27 kali)"
+    ],
+    "rumah_rusak": 436,
+    "rumah_terendam": 18194
+  },
+  "penajam paser utara": {
+    "riwayat_bencana": [
+      "Banjir (48 kali)",
+      "Cuaca Ekstrem (10 kali)",
+      "Kebakaran Hutan Dan Lahan (53 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (8 kali)"
+    ],
+    "rumah_rusak": 225,
+    "rumah_terendam": 4011
+  },
+  "penukal abab lematang ilir": {
+    "riwayat_bencana": [
+      "Banjir (22 kali)",
+      "Cuaca Ekstrem (9 kali)",
+      "Kebakaran Hutan Dan Lahan (16 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 35,
+    "rumah_terendam": 6422
+  },
+  "pesawaran": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (28 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (1 kali)",
+      "Tsunami (1 kali)"
+    ],
+    "rumah_rusak": 1235,
+    "rumah_terendam": 6526
+  },
+  "pesisir barat": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 67,
+    "rumah_terendam": 2783
+  },
+  "pesisir selatan": {
+    "riwayat_bencana": [
+      "Banjir (36 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (9 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 8124,
+    "rumah_terendam": 63266
+  },
+  "pidie": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 483,
+    "rumah_terendam": 4292
+  },
+  "pidie jaya": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Puting Beliung (2 kali)"
+    ],
+    "rumah_rusak": 19,
+    "rumah_terendam": 12011
+  },
+  "pinrang": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (29 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 2021,
+    "rumah_terendam": 8072
+  },
+  "pohuwato": {
+    "riwayat_bencana": [
+      "Banjir (28 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Kekeringan (6 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 9,
+    "rumah_terendam": 9712
+  },
+  "polewali mandar": {
+    "riwayat_bencana": [
+      "Banjir (18 kali)",
+      "Cuaca Ekstrem (20 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (6 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 418,
+    "rumah_terendam": 13370
+  },
+  "ponorogo": {
+    "riwayat_bencana": [
+      "Banjir (18 kali)",
+      "Cuaca Ekstrem (19 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (38 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (36 kali)"
+    ],
+    "rumah_rusak": 285,
+    "rumah_terendam": 1831
+  },
+  "poso": {
+    "riwayat_bencana": [
+      "Banjir (59 kali)",
+      "Cuaca Ekstrem (12 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 271,
+    "rumah_terendam": 4669
+  },
+  "pringsewu": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)"
+    ],
+    "rumah_rusak": 27,
+    "rumah_terendam": 977
+  },
+  "probolinggo": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Cuaca Ekstrem (20 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (7 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (7 kali)"
+    ],
+    "rumah_rusak": 614,
+    "rumah_terendam": 9332
+  },
+  "pulang pisau": {
+    "riwayat_bencana": [
+      "Banjir (42 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (20 kali)"
+    ],
+    "rumah_rusak": 10,
+    "rumah_terendam": 19404
+  },
+  "pulau morotai": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Gempa Bumi (3 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 422,
+    "rumah_terendam": 3522
+  },
+  "pulau taliabu": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)"
+    ],
+    "rumah_rusak": 16,
+    "rumah_terendam": 7094
+  },
+  "puncak": {
+    "riwayat_bencana": [
+      "Kekeringan (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 0
+  },
+  "puncak jaya": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 727
+  },
+  "purbalingga": {
+    "riwayat_bencana": [
+      "Banjir (15 kali)",
+      "Cuaca Ekstrem (46 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (44 kali)"
+    ],
+    "rumah_rusak": 783,
+    "rumah_terendam": 2861
+  },
+  "purwakarta": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (26 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (45 kali)"
+    ],
+    "rumah_rusak": 707,
+    "rumah_terendam": 605
+  },
+  "purworejo": {
+    "riwayat_bencana": [
+      "Banjir (11 kali)",
+      "Cuaca Ekstrem (28 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Kekeringan (4 kali)",
+      "Tanah Longsor (48 kali)"
+    ],
+    "rumah_rusak": 408,
+    "rumah_terendam": 6701
+  },
+  "raja ampat": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 32
+  },
+  "rejang lebong": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 69,
+    "rumah_terendam": 772
+  },
+  "rembang": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (9 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Kekeringan (4 kali)",
+      "Tanah Longsor (9 kali)"
+    ],
+    "rumah_rusak": 326,
+    "rumah_terendam": 3076
+  },
+  "rokan hilir": {
+    "riwayat_bencana": [
+      "Banjir (24 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (21 kali)"
+    ],
+    "rumah_rusak": 431,
+    "rumah_terendam": 38596
+  },
+  "rokan hulu": {
+    "riwayat_bencana": [
+      "Banjir (46 kali)",
+      "Cuaca Ekstrem (10 kali)",
+      "Kebakaran Hutan Dan Lahan (16 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 12439,
+    "rumah_terendam": 22164
+  },
+  "rote ndao": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 8873,
+    "rumah_terendam": 11701
+  },
+  "sabu raijua": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (3 kali)"
+    ],
+    "rumah_rusak": 10375,
+    "rumah_terendam": 7231
+  },
+  "sambas": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Kebakaran Hutan Dan Lahan (12 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 10904
+  },
+  "samosir": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (12 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 35,
+    "rumah_terendam": 1570
+  },
+  "sampang": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (8 kali)",
+      "Kekeringan (1 kali)"
+    ],
+    "rumah_rusak": 86,
+    "rumah_terendam": 28468
+  },
+  "sanggau": {
+    "riwayat_bencana": [
+      "Banjir (20 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kebakaran Hutan Dan Lahan (9 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 52,
+    "rumah_terendam": 13519
+  },
+  "sarmi": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Gempa Bumi (2 kali)"
+    ],
+    "rumah_rusak": 623,
+    "rumah_terendam": 1483
+  },
+  "sarolangun": {
+    "riwayat_bencana": [
+      "Banjir (17 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (34 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 197,
+    "rumah_terendam": 15463
+  },
+  "sekadau": {
+    "riwayat_bencana": [
+      "Banjir (26 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 45,
+    "rumah_terendam": 27018
+  },
+  "selayar": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Gempa Bumi (2 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 915,
+    "rumah_terendam": 1580
+  },
+  "seluma": {
+    "riwayat_bencana": [
+      "Banjir (28 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 496,
+    "rumah_terendam": 9619
+  },
+  "semarang": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (22 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (17 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (42 kali)"
+    ],
+    "rumah_rusak": 294,
+    "rumah_terendam": 4023
+  },
+  "seram bagian barat": {
+    "riwayat_bencana": [
+      "Banjir (29 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 1602,
+    "rumah_terendam": 3701
+  },
+  "seram bagian timur": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gelombang Pasang / Abrasi (4 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (2 kali)"
+    ],
+    "rumah_rusak": 310,
+    "rumah_terendam": 3165
+  },
+  "serang": {
+    "riwayat_bencana": [
+      "Banjir (101 kali)",
+      "Cuaca Ekstrem (116 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (41 kali)",
+      "Kekeringan (7 kali)",
+      "Puting Beliung (18 kali)",
+      "Tanah Longsor (19 kali)",
+      "Tsunami (1 kali)"
+    ],
+    "rumah_rusak": 818,
+    "rumah_terendam": 31715
+  },
+  "serdang bedagai": {
+    "riwayat_bencana": [
+      "Banjir (29 kali)",
+      "Cuaca Ekstrem (13 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 974,
+    "rumah_terendam": 57209
+  },
+  "seruyan": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (26 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 6,
+    "rumah_terendam": 39026
+  },
+  "siak": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (20 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 50,
+    "rumah_terendam": 954
+  },
+  "sidenreng rappang": {
+    "riwayat_bencana": [
+      "Banjir (24 kali)",
+      "Cuaca Ekstrem (38 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (7 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 3415,
+    "rumah_terendam": 20884
+  },
+  "sidoarjo": {
+    "riwayat_bencana": [
+      "Banjir (20 kali)",
+      "Cuaca Ekstrem (59 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (14 kali)",
+      "Puting Beliung (14 kali)"
+    ],
+    "rumah_rusak": 2866,
+    "rumah_terendam": 13086
+  },
+  "sigi": {
+    "riwayat_bencana": [
+      "Banjir (53 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gempa Bumi (2 kali)",
+      "Gempa Bumi Dan Tsunami (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 29606,
+    "rumah_terendam": 8957
+  },
+  "sijunjung": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Cuaca Ekstrem (13 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 232,
+    "rumah_terendam": 3145
+  },
+  "sikka": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gelombang Pasang / Abrasi (3 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 193,
+    "rumah_terendam": 1426
+  },
+  "simalungun": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 191,
+    "rumah_terendam": 20
+  },
+  "simeulue": {
+    "riwayat_bencana": [
+      "Banjir (33 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 226,
+    "rumah_terendam": 7334
+  },
+  "sinjai": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (19 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (14 kali)"
+    ],
+    "rumah_rusak": 228,
+    "rumah_terendam": 5294
+  },
+  "sintang": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)"
+    ],
+    "rumah_rusak": 99,
+    "rumah_terendam": 87587
+  },
+  "situbondo": {
+    "riwayat_bencana": [
+      "Banjir (29 kali)",
+      "Cuaca Ekstrem (37 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (83 kali)",
+      "Kekeringan (5 kali)",
+      "Puting Beliung (7 kali)",
+      "Tanah Longsor (8 kali)"
+    ],
+    "rumah_rusak": 870,
+    "rumah_terendam": 3872
+  },
+  "sleman": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (64 kali)",
+      "Erupsi Gunung Api (9 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (17 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (22 kali)"
+    ],
+    "rumah_rusak": 736,
+    "rumah_terendam": 861
+  },
+  "solok": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Tanah Longsor (13 kali)"
+    ],
+    "rumah_rusak": 194,
+    "rumah_terendam": 6476
+  },
+  "solok selatan": {
+    "riwayat_bencana": [
+      "Banjir (22 kali)",
+      "Cuaca Ekstrem (14 kali)",
+      "Gempa Bumi (1 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 895,
+    "rumah_terendam": 6048
+  },
+  "soppeng": {
+    "riwayat_bencana": [
+      "Banjir (14 kali)",
+      "Cuaca Ekstrem (15 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)"
+    ],
+    "rumah_rusak": 302,
+    "rumah_terendam": 17563
+  },
+  "sorong": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)"
+    ],
+    "rumah_rusak": 12,
+    "rumah_terendam": 1896
+  },
+  "sorong selatan": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)"
+    ],
+    "rumah_rusak": 0,
+    "rumah_terendam": 29
+  },
+  "sragen": {
+    "riwayat_bencana": [
+      "Banjir (32 kali)",
+      "Cuaca Ekstrem (56 kali)",
+      "Kebakaran Hutan Dan Lahan (55 kali)",
+      "Kekeringan (12 kali)",
+      "Puting Beliung (8 kali)",
+      "Tanah Longsor (23 kali)"
+    ],
+    "rumah_rusak": 1123,
+    "rumah_terendam": 9140
+  },
+  "subang": {
+    "riwayat_bencana": [
+      "Banjir (23 kali)",
+      "Cuaca Ekstrem (25 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (25 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (12 kali)",
+      "Tanah Longsor (18 kali)"
+    ],
+    "rumah_rusak": 424,
+    "rumah_terendam": 73313
+  },
+  "sukabumi": {
+    "riwayat_bencana": [
+      "Banjir (59 kali)",
+      "Cuaca Ekstrem (160 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (21 kali)",
+      "Kebakaran Hutan Dan Lahan (15 kali)",
+      "Kekeringan (5 kali)",
+      "Puting Beliung (29 kali)",
+      "Tanah Longsor (299 kali)"
+    ],
+    "rumah_rusak": 13021,
+    "rumah_terendam": 6627
+  },
+  "sukamara": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)",
+      "Kebakaran Hutan Dan Lahan (44 kali)"
+    ],
+    "rumah_rusak": 1,
+    "rumah_terendam": 4305
+  },
+  "sukoharjo": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (18 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Kebakaran Hutan Dan Lahan (12 kali)",
+      "Kekeringan (3 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 330,
+    "rumah_terendam": 5619
+  },
+  "sumba barat": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kekeringan (2 kali)"
+    ],
+    "rumah_rusak": 67,
+    "rumah_terendam": 227
+  },
+  "sumba barat daya": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kekeringan (2 kali)"
+    ],
+    "rumah_rusak": 163,
+    "rumah_terendam": 44
+  },
+  "sumba tengah": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)"
+    ],
+    "rumah_rusak": 64,
+    "rumah_terendam": 443
+  },
+  "sumba timur": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (19 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kekeringan (2 kali)",
+      "Tanah Longsor (8 kali)"
+    ],
+    "rumah_rusak": 2792,
+    "rumah_terendam": 2678
+  },
+  "sumbawa": {
+    "riwayat_bencana": [
+      "Banjir (48 kali)",
+      "Cuaca Ekstrem (17 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 13577,
+    "rumah_terendam": 15688
+  },
+  "sumbawa barat": {
+    "riwayat_bencana": [
+      "Banjir (26 kali)",
+      "Cuaca Ekstrem (13 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (3 kali)"
+    ],
+    "rumah_rusak": 18665,
+    "rumah_terendam": 14369
+  },
+  "sumedang": {
+    "riwayat_bencana": [
+      "Banjir (42 kali)",
+      "Cuaca Ekstrem (34 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (51 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (133 kali)"
+    ],
+    "rumah_rusak": 2754,
+    "rumah_terendam": 5192
+  },
+  "sumenep": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (17 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (4 kali)"
+    ],
+    "rumah_rusak": 1104,
+    "rumah_terendam": 178
+  },
+  "supiori": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)"
+    ],
+    "rumah_rusak": 126,
+    "rumah_terendam": 45
+  },
+  "tabalong": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Kebakaran Hutan Dan Lahan (15 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 16,
+    "rumah_terendam": 7925
+  },
+  "tabanan": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (7 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (25 kali)"
+    ],
+    "rumah_rusak": 53,
+    "rumah_terendam": 25
+  },
+  "takalar": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (48 kali)",
+      "Gelombang Pasang / Abrasi (6 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (3 kali)"
+    ],
+    "rumah_rusak": 591,
+    "rumah_terendam": 5325
+  },
+  "tambrauw": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (1 kali)"
+    ],
+    "rumah_rusak": 8,
+    "rumah_terendam": 727
+  },
+  "tana tidung": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 10,
+    "rumah_terendam": 38
+  },
+  "tana toraja": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (28 kali)",
+      "Kebakaran Hutan Dan Lahan (15 kali)",
+      "Puting Beliung (4 kali)",
+      "Tanah Longsor (56 kali)"
+    ],
+    "rumah_rusak": 200,
+    "rumah_terendam": 841
+  },
+  "tanah bumbu": {
+    "riwayat_bencana": [
+      "Banjir (23 kali)",
+      "Cuaca Ekstrem (11 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (37 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 78,
+    "rumah_terendam": 14486
+  },
+  "tanah datar": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (14 kali)",
+      "Erupsi Gunung Api (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 218,
+    "rumah_terendam": 1242
+  },
+  "tanah laut": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Cuaca Ekstrem (25 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (140 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (2 kali)"
+    ],
+    "rumah_rusak": 203,
+    "rumah_terendam": 23070
+  },
+  "tangerang": {
+    "riwayat_bencana": [
+      "Banjir (22 kali)",
+      "Cuaca Ekstrem (10 kali)",
+      "Gempa Bumi (2 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 628,
+    "rumah_terendam": 13797
+  },
+  "tanggamus": {
+    "riwayat_bencana": [
+      "Banjir (22 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Kekeringan (1 kali)",
+      "Tanah Longsor (4 kali)",
+      "Tsunami (1 kali)"
+    ],
+    "rumah_rusak": 3463,
+    "rumah_terendam": 7467
+  },
+  "tanjung jabung barat": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (4 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (8 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 22,
+    "rumah_terendam": 336
+  },
+  "tanjung jabung timur": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (7 kali)"
+    ],
+    "rumah_rusak": 60,
+    "rumah_terendam": 755
+  },
+  "tapanuli selatan": {
+    "riwayat_bencana": [
+      "Banjir (20 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 28,
+    "rumah_terendam": 2040
+  },
+  "tapanuli tengah": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (3 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)"
+    ],
+    "rumah_rusak": 325,
+    "rumah_terendam": 1536
+  },
+  "tapanuli utara": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (5 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Tanah Longsor (7 kali)"
+    ],
+    "rumah_rusak": 1904,
+    "rumah_terendam": 810
+  },
+  "tapin": {
+    "riwayat_bencana": [
+      "Banjir (30 kali)",
+      "Cuaca Ekstrem (9 kali)",
+      "Kebakaran Hutan Dan Lahan (86 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 22,
+    "rumah_terendam": 5431
+  },
+  "tasikmalaya": {
+    "riwayat_bencana": [
+      "Banjir (16 kali)",
+      "Cuaca Ekstrem (14 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (3 kali)",
+      "Tanah Longsor (33 kali)"
+    ],
+    "rumah_rusak": 314,
+    "rumah_terendam": 2952
+  },
+  "tebo": {
+    "riwayat_bencana": [
+      "Banjir (13 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (8 kali)"
+    ],
+    "rumah_rusak": 2714,
+    "rumah_terendam": 20591
+  },
+  "tegal": {
+    "riwayat_bencana": [
+      "Banjir (34 kali)",
+      "Cuaca Ekstrem (32 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Kekeringan (3 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (25 kali)"
+    ],
+    "rumah_rusak": 1944,
+    "rumah_terendam": 18930
+  },
+  "teluk bintuni": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)"
+    ],
+    "rumah_rusak": 205,
+    "rumah_terendam": 4471
+  },
+  "teluk wondama": {
+    "riwayat_bencana": [
+      "Banjir (8 kali)"
+    ],
+    "rumah_rusak": 14,
+    "rumah_terendam": 1703
+  },
+  "temanggung": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (68 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Kebakaran Hutan Dan Lahan (12 kali)",
+      "Kekeringan (5 kali)",
+      "Puting Beliung (10 kali)",
+      "Tanah Longsor (111 kali)"
+    ],
+    "rumah_rusak": 732,
+    "rumah_terendam": 762
+  },
+  "timor tengah selatan": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kekeringan (2 kali)",
+      "Puting Beliung (1 kali)"
+    ],
+    "rumah_rusak": 425,
+    "rumah_terendam": 483
+  },
+  "timor tengah utara": {
+    "riwayat_bencana": [
+      "Banjir (7 kali)",
+      "Cuaca Ekstrem (6 kali)",
+      "Kekeringan (3 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 334,
+    "rumah_terendam": 3206
+  },
+  "toba": {
+    "riwayat_bencana": [
+      "Banjir (4 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 50,
+    "rumah_terendam": 870
+  },
+  "toba samosir": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (2 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 208,
+    "rumah_terendam": 0
+  },
+  "tojo una una": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)"
+    ],
+    "rumah_rusak": 15,
+    "rumah_terendam": 372
+  },
+  "tojo una-una": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (7 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Gempa Bumi (2 kali)"
+    ],
+    "rumah_rusak": 117,
+    "rumah_terendam": 958
+  },
+  "toli toli": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)",
+      "Cuaca Ekstrem (4 kali)"
+    ],
+    "rumah_rusak": 9,
+    "rumah_terendam": 59
+  },
+  "toli-toli": {
+    "riwayat_bencana": [
+      "Banjir (44 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (2 kali)",
+      "Tanah Longsor (2 kali)"
+    ],
+    "rumah_rusak": 95,
+    "rumah_terendam": 6736
+  },
+  "tolikara": {
+    "riwayat_bencana": [
+      "Banjir (2 kali)"
+    ],
+    "rumah_rusak": 44,
+    "rumah_terendam": 867
+  },
+  "toraja utara": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (8 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (13 kali)"
+    ],
+    "rumah_rusak": 53,
+    "rumah_terendam": 0
+  },
+  "trenggalek": {
+    "riwayat_bencana": [
+      "Banjir (12 kali)",
+      "Cuaca Ekstrem (14 kali)",
+      "Gempa Bumi (3 kali)",
+      "Kebakaran Hutan Dan Lahan (26 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (62 kali)"
+    ],
+    "rumah_rusak": 466,
+    "rumah_terendam": 9965
+  },
+  "tuban": {
+    "riwayat_bencana": [
+      "Banjir (19 kali)",
+      "Cuaca Ekstrem (22 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (3 kali)",
+      "Kekeringan (4 kali)",
+      "Puting Beliung (2 kali)",
+      "Tanah Longsor (5 kali)"
+    ],
+    "rumah_rusak": 866,
+    "rumah_terendam": 5880
+  },
+  "tulang bawang": {
+    "riwayat_bencana": [
+      "Banjir (9 kali)",
+      "Cuaca Ekstrem (11 kali)"
+    ],
+    "rumah_rusak": 743,
+    "rumah_terendam": 8378
+  },
+  "tulang bawang barat": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Cuaca Ekstrem (2 kali)"
+    ],
+    "rumah_rusak": 13,
+    "rumah_terendam": 39
+  },
+  "tulungagung": {
+    "riwayat_bencana": [
+      "Banjir (6 kali)",
+      "Cuaca Ekstrem (21 kali)",
+      "Gempa Bumi (2 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (1 kali)",
+      "Tanah Longsor (6 kali)"
+    ],
+    "rumah_rusak": 1502,
+    "rumah_terendam": 324
+  },
+  "wajo": {
+    "riwayat_bencana": [
+      "Banjir (41 kali)",
+      "Cuaca Ekstrem (40 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (1 kali)",
+      "Kekeringan (1 kali)",
+      "Puting Beliung (12 kali)",
+      "Tanah Longsor (4 kali)"
+    ],
+    "rumah_rusak": 2175,
+    "rumah_terendam": 107146
+  },
+  "wakatobi": {
+    "riwayat_bencana": [
+      "Cuaca Ekstrem (4 kali)"
+    ],
+    "rumah_rusak": 186,
+    "rumah_terendam": 0
+  },
+  "waropen": {
+    "riwayat_bencana": [
+      "Banjir (3 kali)",
+      "Cuaca Ekstrem (1 kali)",
+      "Gelombang Pasang / Abrasi (5 kali)",
+      "Gelombang Pasang Dan Abrasi (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 354,
+    "rumah_terendam": 876
+  },
+  "way kanan": {
+    "riwayat_bencana": [
+      "Banjir (5 kali)",
+      "Cuaca Ekstrem (2 kali)",
+      "Kebakaran Hutan Dan Lahan (5 kali)",
+      "Tanah Longsor (3 kali)"
+    ],
+    "rumah_rusak": 91,
+    "rumah_terendam": 896
+  },
+  "wonogiri": {
+    "riwayat_bencana": [
+      "Banjir (34 kali)",
+      "Cuaca Ekstrem (54 kali)",
+      "Gelombang Pasang / Abrasi (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (45 kali)",
+      "Kekeringan (3 kali)",
+      "Tanah Longsor (65 kali)"
+    ],
+    "rumah_rusak": 942,
+    "rumah_terendam": 2474
+  },
+  "wonosobo": {
+    "riwayat_bencana": [
+      "Banjir (10 kali)",
+      "Cuaca Ekstrem (34 kali)",
+      "Erupsi Gunung Api (1 kali)",
+      "Gempa Bumi (1 kali)",
+      "Kebakaran Hutan Dan Lahan (4 kali)",
+      "Puting Beliung (5 kali)",
+      "Tanah Longsor (50 kali)"
+    ],
+    "rumah_rusak": 1736,
+    "rumah_terendam": 3035
+  },
+  "yahukimo": {
+    "riwayat_bencana": [
+      "Banjir (1 kali)",
+      "Tanah Longsor (1 kali)"
+    ],
+    "rumah_rusak": 1421,
+    "rumah_terendam": 727
+  }
+}
