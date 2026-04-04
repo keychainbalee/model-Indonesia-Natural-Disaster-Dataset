@@ -1,41 +1,44 @@
-# ⛑️ SakuSelamat NLP Model
+# 🤖 SakuSelamat: On-Device Disaster Intelligence
 
-Repositori ini berisi alur kerja *Machine Learning* dan *Natural Language Processing* (NLP) untuk **SakuSelamat**, sebuah aplikasi web berbasis PWA (*Progressive Web App*) untuk kesiapsiagaan bencana. 
-
-Model ini dirancang dengan prinsip **"Small Apps for Big Preparedness"**, menghasilkan arsitektur AI yang sangat ringan sehingga dapat diekspor ke format TensorFlow.js (TFJS) dan dijalankan secara *offline* murni di sisi klien (*browser*).
+SakuSelamat adalah mesin NLP (Natural Language Processing) di balik aplikasi PWA kesiapsiagaan bencana dengan filosofi **"Small Apps for Big Preparedness"**. Repositori ini menyimpan seluruh rangkaian proses pengembangan model, mulai dari pemrosesan dataset hingga optimasi arsitektur saraf.
 
 ---
 
-## 📊 Dataset
+## 🚀 Filosofi & Arsitektur
+Kami percaya bahwa saat bencana terjadi, koneksi internet seringkali tidak stabil. Oleh karena itu, model ini dibangun dengan prinsip:
 
-Model ini dilatih menggunakan dua jenis sumber data utama:
-
-1. **Dataset Intent Konversasional (Manual/Sintetis)**
-   * Berisi pola pertanyaan (`patterns`) dan respons darurat (`responses`) terkait prosedur evakuasi dan P3K (Pertolongan Pertama Pada Kecelakaan).
-   * **Kategori Intent:** `gempa`, `banjir`, `pendarahan`, `cek_risiko`, dan sapaan dasar.
-2. **Indonesia Natural Disaster Dataset (Kaggle)**
-   * Sumber: [BNPB Records](https://www.kaggle.com/datasets/maudiana/indonesia-natural-disaster-dataset-bnpb-records)
-   * Digunakan untuk mengekstrak *Knowledge Base* historis bencana per wilayah (Kabupaten/Kota) sejak tahun 2021. Data diekstrak dan diringkas menjadi file JSON berukuran hitungan Kilobyte.
+* **Ultra-Lightweight:** Arsitektur yang ramping untuk memastikan waktu pemuatan (loading) yang instan.
+* **Privacy-First:** Seluruh proses inferensi dilakukan di sisi klien menggunakan **TensorFlow.js (TFJS)**. Tidak ada data percakapan yang dikirim ke server.
+* **Zero Latency:** Respons instan bahkan dalam mode *offline* murni di dalam browser.
 
 ---
 
-## 🧠 Arsitektur Model
+## 📂 Struktur Data & Intent
+Model dilatih menggunakan dataset hibrida (Manual & Sintetis) yang dirancang untuk menangani situasi kritis dengan akurasi tinggi.
 
-Untuk menjaga ukuran model tetap minimalis (< 1 MB) agar ideal untuk aplikasi berbasis web, kami menggunakan arsitektur *Deep Learning* sederhana menggunakan **TensorFlow/Keras**:
-
-- **Layer 1: Embedding** (`vocab_size=1000`, `output_dim=16`) - Mengonversi token kata menjadi vektor padat (*dense vectors*).
-- **Layer 2: GlobalAveragePooling1D** - Meratakan (*flatten*) dimensi sekuensial.
-- **Layer 3: Dense (Hidden Layer)** - 16 neuron dengan fungsi aktivasi `ReLU`.
-- **Layer 4: Dense (Output Layer)** - Jumlah neuron menyesuaikan jumlah *intent*, menggunakan aktivasi `Softmax` untuk klasifikasi probabilitas.
+### Kategori Utama Model
+| Intent | Deskripsi | Fokus Edukasi |
+| :--- | :--- | :--- |
+| **Bencana Alam** | Respon darurat untuk anomali alam. | Prosedur evakuasi Gempa & Banjir. |
+| **Medis (P3K)** | Tindakan medis awal yang krusial. | Penanganan Pendarahan & Luka. |
+| **Analisis Risiko** | Deteksi dini potensi bahaya. | Fitur `cek_risiko` mandiri. |
+| **Small Talk** | Interaksi manusiawi dasar. | Sapaan & pengenalan bot. |
 
 ---
 
-## ⚙️ Cara Melatih Model (Training)
+## 🛠️ Alur Kerja Teknis
+1.  **Preprocessing:** Tokenisasi dan pembersihan teks bahasa Indonesia secara efisien.
+2.  **Training:** Pelatihan model menggunakan framework TensorFlow/Keras.
+3.  **Optimization:** Kuantisasi model untuk memperkecil ukuran file tanpa mengorbankan akurasi secara signifikan.
+4.  **Deployment:** Konversi model ke format `.json` dan `.bin` untuk integrasi langsung dengan web browser melalui TFJS.
 
-Seluruh proses *training* dilakukan di Google Colab.
+---
 
-1. Buka *notebook* Colab yang disediakan di repositori ini.
-2. Pastikan file dataset historis `data_bnpb.csv` sudah diunggah ke *environment* Colab.
-3. Instal dependensi TensorFlow.js:
-   ```bash
-   pip install tensorflowjs
+## 📋 Persyaratan Sistem
+Karena model ini berjalan di sisi klien, pengguna hanya membutuhkan:
+* Browser modern (Chrome, Edge, Safari, atau Firefox).
+* Dukungan terhadap Service Workers (untuk fitur PWA/Offline).
+
+---
+
+> **Catatan Penting:** Model ini adalah alat bantu edukasi dan panduan awal. Dalam situasi darurat yang mengancam nyawa, selalu prioritaskan instruksi dari otoritas berwenang dan layanan darurat lokal.
